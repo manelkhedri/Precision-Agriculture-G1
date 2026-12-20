@@ -1,0 +1,8 @@
+evidence_id,claim,metric,DT_value,KNN_value,gap_abs,gap_pct
+1,DT outperforms KNN in Stratified (best configs),Macro-F1,0.999,0.5078,0.4912,96.7
+2,DT outperforms KNN in TimeSeries (best configs),Macro-F1,0.9966,0.4799,0.5167,107.7
+3,Scaling impact: DT invariant vs KNN sensitive (C1→C3_standard),Macro-F1 delta (Stratified),-0.0001,0.1333,0.1334,35.6
+4,KNN fails on minority class Heat_Stress (TimeSeries),F1 Heat_Stress,0.9894,0.2284,0.761,333.2
+5,DT more fold-stable than KNN (CV ratio std/mean),CV ratio,0.0012,0.0818,0.0806,68.2
+6,DT robust to temporal shift; KNN loses more (Strat − TS),Delta Macro-F1 (best configs),0.0024,0.0279,0.0255,11.6
+7,DT ~invariant across all configs (max spread),Max − Min Macro-F1 across configs (Stratified),0.0003,0.2188,,

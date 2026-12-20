@@ -1,0 +1,9 @@
+strategy,metric,DT_best_config,DT_value,KNN_best_config,KNN_value,DT_minus_KNN,DT_over_KNN_pct
+Stratified,accuracy,C4_iqr_clip,0.9993,C3_standard,0.6149,0.3844,62.5
+Stratified,macro_f1,C4_iqr_clip,0.999,C3_standard,0.5078,0.4912,96.7
+Stratified,weighted_f1,C4_iqr_clip,0.9993,C3_standard,0.6014,0.3979,66.2
+Stratified,balanced_accuracy,C4_iqr_clip,0.9989,C3_standard,0.4844,0.5145,106.2
+TimeSeries,accuracy,C5_temporal,0.9979,C3_standard,0.5914,0.4065,68.7
+TimeSeries,macro_f1,C5_temporal,0.9966,C3_standard,0.4799,0.5167,107.7
+TimeSeries,weighted_f1,C5_temporal,0.9979,C3_standard,0.5768,0.4211,73.0
+TimeSeries,balanced_accuracy,C5_temporal,0.9967,C3_standard,0.4579,0.5388,117.7

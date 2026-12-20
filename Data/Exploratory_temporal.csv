@@ -1,0 +1,63 @@
+metric,value,unit,details
+n_observations,15000,rows,Total rows in data_clean.csv
+timestamp_min,2024-01-01 00:00:00,datetime,First observation
+timestamp_max,2024-11-08 11:30:00,datetime,Last observation
+time_span,312 days 11:30:00,timedelta,Max - Min timestamp
+is_monotonic_increasing,True,bool,Chronological order check
+n_duplicate_timestamps,0,count,Repeated timestamps
+n_unparseable_timestamps,0,count,NaT after parsing
+expected_interval,0 days 00:30:00,timedelta,Declared expected sampling interval
+n_intervals,14999,count,Consecutive intervals evaluated
+n_equal_expected,14999,count,Intervals equal to 30 min
+n_less_than_expected,0,count,Intervals shorter than 30 min
+n_greater_than_expected,0,count,Intervals longer than 30 min (gaps)
+n_irregular_intervals,0,count,Intervals != 30 min
+regularity_ratio,1.0,ratio,Share of intervals equal to 30 min
+expected_observations_from_span,15000,count,Expected obs on a strict 30-min grid
+missing_intervals,0,count,Expected minus observed observations
+n_days_covered,313,count,Distinct calendar days
+daily_count_min,24,count,Minimum observations in one day
+daily_count_max,48,count,Maximum observations in one day
+daily_count_median,48.0,count,Median observations per day
+expected_obs_per_full_day,48,count,48 obs/day at 30-min frequency
+n_sparse_days,1,count,Days with < 48 observations
+sparse_days_list,2024-11-08,dates,Sparse days list (boundary partial days expected)
+Step3_global_hourly_air_temperature_c_ADF_stat,-15.8925,stat,"nobs=7463, used_lag=36"
+Step3_global_hourly_air_temperature_c_ADF_pvalue,0.0,p-value,reject H0 (stationary evidence) [historical sample only]
+Step3_global_hourly_air_temperature_c_KPSS_stat,0.0168,stat,lags=32
+Step3_global_hourly_air_temperature_c_KPSS_pvalue,0.1,p-value,fail to reject H0 (stationary evidence) [historical sample only]
+Step3_global_hourly_air_temperature_c_LjungBox_stat,151628.5482,stat,lags=48
+Step3_global_hourly_air_temperature_c_LjungBox_pvalue,0.0,p-value,autocorrelation detected (reject H0) [historical sample only]
+Step3_global_hourly_soil_moisture_pct_ADF_stat,-87.5502,stat,"nobs=7499, used_lag=0"
+Step3_global_hourly_soil_moisture_pct_ADF_pvalue,0.0,p-value,reject H0 (stationary evidence) [historical sample only]
+Step3_global_hourly_soil_moisture_pct_KPSS_stat,0.0941,stat,lags=7
+Step3_global_hourly_soil_moisture_pct_KPSS_pvalue,0.1,p-value,fail to reject H0 (stationary evidence) [historical sample only]
+Step3_global_hourly_soil_moisture_pct_LjungBox_stat,52.8417,stat,lags=48
+Step3_global_hourly_soil_moisture_pct_LjungBox_pvalue,0.292529,p-value,no significant autocorrelation (fail to reject H0) [historical sample only]
+Step3_global_hourly_relative_humidity_pct_ADF_stat,-15.7198,stat,"nobs=7463, used_lag=36"
+Step3_global_hourly_relative_humidity_pct_ADF_pvalue,0.0,p-value,reject H0 (stationary evidence) [historical sample only]
+Step3_global_hourly_relative_humidity_pct_KPSS_stat,0.0434,stat,lags=32
+Step3_global_hourly_relative_humidity_pct_KPSS_pvalue,0.1,p-value,fail to reject H0 (stationary evidence) [historical sample only]
+Step3_global_hourly_relative_humidity_pct_LjungBox_stat,120377.0847,stat,lags=48
+Step3_global_hourly_relative_humidity_pct_LjungBox_pvalue,0.0,p-value,autocorrelation detected (reject H0) [historical sample only]
+Step3_global_hourly_target_code_mean_ADF_stat,-13.291,stat,"nobs=7463, used_lag=36"
+Step3_global_hourly_target_code_mean_ADF_pvalue,0.0,p-value,reject H0 (stationary evidence) [historical sample only]
+Step3_global_hourly_target_code_mean_KPSS_stat,0.1477,stat,lags=147
+Step3_global_hourly_target_code_mean_KPSS_pvalue,0.1,p-value,fail to reject H0 (stationary evidence) [historical sample only]
+Step3_global_hourly_target_code_mean_LjungBox_stat,6074.9727,stat,lags=48
+Step3_global_hourly_target_code_mean_LjungBox_pvalue,0.0,p-value,autocorrelation detected (reject H0) [historical sample only]
+Step3_global_hourly_target_binary_dry_mean_ADF_stat,-86.1219,stat,"nobs=7499, used_lag=0"
+Step3_global_hourly_target_binary_dry_mean_ADF_pvalue,0.0,p-value,reject H0 (stationary evidence) [historical sample only]
+Step3_global_hourly_target_binary_dry_mean_KPSS_stat,0.2341,stat,lags=12
+Step3_global_hourly_target_binary_dry_mean_KPSS_pvalue,0.1,p-value,fail to reject H0 (stationary evidence) [historical sample only]
+Step3_global_hourly_target_binary_dry_mean_LjungBox_stat,51.9179,stat,lags=48
+Step3_global_hourly_target_binary_dry_mean_LjungBox_pvalue,0.323784,p-value,no significant autocorrelation (fail to reject H0) [historical sample only]
+Step3_per_sensor_SN_007_air_temperature_c_ADF_stat,-20.5954,stat,"nobs=477, used_lag=0"
+Step3_per_sensor_SN_007_air_temperature_c_ADF_pvalue,0.0,p-value,reject H0 (stationary evidence) [historical sample only]
+Step3_per_sensor_SN_007_air_temperature_c_KPSS_stat,0.0493,stat,lags=2
+Step3_per_sensor_SN_007_air_temperature_c_KPSS_pvalue,0.1,p-value,fail to reject H0 (stationary evidence) [historical sample only]
+Step3_per_sensor_SN_007_air_temperature_c_LjungBox_stat,53.1723,stat,lags=48
+Step3_per_sensor_SN_007_air_temperature_c_LjungBox_pvalue,0.281778,p-value,no significant autocorrelation (fail to reject H0) [historical sample only]
+Step3_target_month_chi2_stat,36.5217,stat,dof=40
+Step3_target_month_chi2_pvalue,0.627635,p-value,no statistically significant month-to-month target shift (p >= 0.05) [historical sample only]
+Step3_caution_note,diagnostic_only,text,Statistical tests describe historical sample dependence only; they do NOT prove future behavior will match the past.

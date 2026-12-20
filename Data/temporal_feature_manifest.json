@@ -1,0 +1,54 @@
+{
+  "source_dataset": "Data/data_clean.csv",
+  "output_file": "Data/temporal_features.csv",
+  "script_file": "temporal_features.py",
+  "row_identity_column": "row_id",
+  "time_column": "timestamp",
+  "grouping_column": "sensor_node_id",
+  "formulas": {
+    "hour_sin": "sin(2 * pi * hour / 24)",
+    "hour_cos": "cos(2 * pi * hour / 24)",
+    "hour_of_day": "timestamp.dt.hour (integer 0..23, audit column)",
+    "lag_1_<var>": "previous available observation of the SAME sensor (past only)",
+    "lag_2_<var>": "observation two steps earlier of the SAME sensor (past only)"
+  },
+  "engineered_columns": [
+    "hour_of_day",
+    "hour_sin",
+    "hour_cos",
+    "lag_1_air_temperature_c",
+    "lag_2_air_temperature_c",
+    "lag_1_relative_humidity_pct",
+    "lag_2_relative_humidity_pct",
+    "lag_1_soil_moisture_pct",
+    "lag_2_soil_moisture_pct",
+    "lag_1_soil_temperature_c",
+    "lag_2_soil_temperature_c",
+    "lag_1_solar_radiation_w_m2",
+    "lag_2_solar_radiation_w_m2"
+  ],
+  "lag_source_columns": [
+    "air_temperature_c",
+    "relative_humidity_pct",
+    "soil_moisture_pct",
+    "soil_temperature_c",
+    "solar_radiation_w_m2"
+  ],
+  "lag_direction": "past_to_present_only (shift(+1), shift(+2); no future information)",
+  "grouping_by_sensor": true,
+  "grouping_note": "Lags are computed separately within each sensor_node_id series after chronological sorting. Because sensors rotate (~15h spacing per sensor), lag_1/lag_2 represent the previous one/two readings of the same device, not 30-minute global neighbors.",
+  "boundary_handling": {
+    "rule": "First row per sensor: lag_1=NaN; first two rows: lag_2=NaN.",
+    "backfill_used": false,
+    "ffill_used": false,
+    "reason": "Backfill/ffill across time would use future info; prohibited.",
+    "downstream": "NaNs are imputed fold-safely inside each fold by the train-only imputer.",
+    "nan_counts": {
+      "lag_1_total_nans": 150,
+      "lag_2_total_nans": 300
+    }
+  },
+  "availability_assumption": "At prediction time t, only features computed from readings at or before t are used. hour_sin/cos depend only on timestamp t. Per-sensor lags depend only on earlier readings of the same sensor.",
+  "daily_cycle_justification": "Phase 2 Step 3 showed a strong 24-hour diurnal cycle (ACF ~0.9, Ljung-Box p=0.000) in air_temperature_c and relative_humidity_pct; hour cyclic encodings are justified.",
+  "lag_justification": "Phase 2 Step 4 showed primary signal at lag=0 and weak past lags globally; per-sensor lags are included for Step-10 compliance and will be evaluated empirically in Step 11 (C5_temporal vs C1_basic)."
+}

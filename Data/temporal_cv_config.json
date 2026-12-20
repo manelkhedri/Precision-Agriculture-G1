@@ -1,0 +1,20 @@
+{
+  "n_splits": 5,
+  "gap": 48,
+  "timestamp_column": "timestamp",
+  "ordering_rule": "strict_chronological_ascending",
+  "dataset_version": "v1.0-cleaned",
+  "scope": "development_only",
+  "n_development_rows": 11952,
+  "sampling_interval_min": 30,
+  "gap_hours": 24,
+  "classes": [
+    "Adverse",
+    "Dry_Stress",
+    "Heat_Stress",
+    "High_Humidity",
+    "Optimal"
+  ],
+  "stratification": false,
+  "split_rule": "sklearn.model_selection.TimeSeriesSplit(n_splits=5, gap=48) applied on development rows sorted by timestamp; expanding training window; gap rows excluded from both train and validation per fold; chronological order strictly enforced."
+}

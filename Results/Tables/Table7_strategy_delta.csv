@@ -1,0 +1,17 @@
+model,config,macro_f1_Stratified,macro_f1_TimeSeries,delta_Strat_minus_TS,delta_pct_of_TS
+KNN,C3_standard,0.5078,0.4799,0.0279,5.81
+KNN,C4_iqr_clip,0.3744,0.3496,0.0248,7.09
+KNN,C2_knn,0.3745,0.3507,0.0238,6.79
+KNN,C1_basic,0.3745,0.3507,0.0238,6.79
+KNN,C2_mean,0.3745,0.3507,0.0238,6.79
+KNN,C4_quantile_clip,0.3725,0.3504,0.0221,6.31
+KNN,C3_robust,0.4465,0.4318,0.0147,3.4
+KNN,C5_temporal,0.289,0.2842,0.0048,1.69
+DecisionTree,C4_iqr_clip,0.999,0.9963,0.0027,0.27
+DecisionTree,C2_knn,0.9989,0.9963,0.0026,0.26
+DecisionTree,C1_basic,0.9989,0.9963,0.0026,0.26
+DecisionTree,C2_mean,0.9989,0.9963,0.0026,0.26
+DecisionTree,C4_quantile_clip,0.9989,0.9963,0.0026,0.26
+DecisionTree,C3_standard,0.9988,0.9965,0.0023,0.23
+DecisionTree,C5_temporal,0.9988,0.9966,0.0022,0.22
+DecisionTree,C3_robust,0.9987,0.9965,0.0022,0.22

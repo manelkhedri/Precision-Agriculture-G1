@@ -1,0 +1,9 @@
+preprocessing_config,DecisionTree_Stratified,DecisionTree_TimeSeries,KNN_Stratified,KNN_TimeSeries
+C1_basic,0.9989,0.9963,0.3745,0.3507
+C2_mean,0.9989,0.9963,0.3745,0.3507
+C2_knn,0.9989,0.9963,0.3745,0.3507
+C3_standard,0.9988,0.9965,0.5078,0.4799
+C3_robust,0.9987,0.9965,0.4465,0.4318
+C4_quantile_clip,0.9989,0.9963,0.3725,0.3504
+C4_iqr_clip,0.999,0.9963,0.3744,0.3496
+C5_temporal,0.9988,0.9966,0.289,0.2842

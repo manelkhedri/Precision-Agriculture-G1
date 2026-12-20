@@ -1,0 +1,9 @@
+rule_id,column_or_row,action,reason,evidence,learned_or_fixed
+R1,timestamp,CAST_TO_DATETIME,Timestamp must be a proper datetime for temporal splits.,0 rows became NaT,fixed
+R2,NUMERIC_COLUMNS,CAST_TO_NUMERIC,Ensure consistent numeric dtype; non-numeric strings → NaN.,22 columns coerced,fixed
+R3,FULL_ROW,DROP_DUPLICATES,Exact duplicate rows carry no additional information.,0 rows removed,fixed
+R4,timestamp,DROP_INVALID_TIMESTAMP,Rows without a valid timestamp cannot be assigned to a fold.,0 rows removed,fixed
+R5,environmental_condition,DROP_MISSING_TARGET,Supervised learning requires a label.,0 rows removed,fixed
+R6,ALL_NUMERIC,KEEP_EXTREMES,Extreme values may be genuine environmental events; clipping is a learned step in Phase 4 (train only).,no deterministic clipping applied here,fixed
+R7,row_id,PRESERVE,row_id must remain stable across the whole pipeline.,row_id unchanged after cleaning,fixed
+R8,timestamp,SORT_ASCENDING,Chronological order is required for temporal splits in Phase 3.,sorted ascending by timestamp,fixed

@@ -1,0 +1,99 @@
+{
+  "target_column": "environmental_condition",
+  "time_column": "timestamp",
+  "drop_columns": [
+    "row_id",
+    "timestamp",
+    "environmental_condition"
+  ],
+  "numeric_columns": [
+    "latitude",
+    "longitude",
+    "air_temperature_c",
+    "relative_humidity_pct",
+    "soil_temperature_c",
+    "soil_moisture_pct",
+    "soil_ph",
+    "soil_ec_ds_m",
+    "nitrogen_mg_kg",
+    "phosphorus_mg_kg",
+    "potassium_mg_kg",
+    "atmospheric_pressure_hpa",
+    "solar_radiation_w_m2",
+    "light_intensity_lux",
+    "wind_speed_m_s",
+    "wind_direction_deg",
+    "rainfall_mm",
+    "leaf_wetness_pct",
+    "co2_ppm",
+    "evapotranspiration_mm",
+    "battery_level_pct",
+    "signal_strength_dbm"
+  ],
+  "categorical_columns": [
+    "sensor_node_id",
+    "field_zone",
+    "crop_type",
+    "growth_stage",
+    "sensor_status"
+  ],
+  "configs": {
+    "C1_basic": {
+      "description": "Basic preprocessing: median imputation + one-hot encoding, no scaling, no clipping",
+      "imputer": "median",
+      "scaler": null,
+      "clipper": null,
+      "use_temporal_features": false
+    },
+    "C2_mean": {
+      "description": "C1 + mean imputation alternative",
+      "imputer": "mean",
+      "scaler": null,
+      "clipper": null,
+      "use_temporal_features": false
+    },
+    "C2_knn": {
+      "description": "C1 + KNN imputation (k=5) alternative",
+      "imputer": "knn",
+      "scaler": null,
+      "clipper": null,
+      "use_temporal_features": false
+    },
+    "C3_standard": {
+      "description": "C1 + StandardScaler on numeric predictors",
+      "imputer": "median",
+      "scaler": "standard",
+      "clipper": null,
+      "use_temporal_features": false
+    },
+    "C3_robust": {
+      "description": "C1 + RobustScaler on numeric predictors",
+      "imputer": "median",
+      "scaler": "robust",
+      "clipper": null,
+      "use_temporal_features": false
+    },
+    "C4_quantile_clip": {
+      "description": "C1 + train-learned 1st\u201399th percentile clipping on numeric predictors",
+      "imputer": "median",
+      "scaler": null,
+      "clipper": "quantile",
+      "use_temporal_features": false
+    },
+    "C4_iqr_clip": {
+      "description": "C1 + train-learned IQR (1.5x) clipping on numeric predictors",
+      "imputer": "median",
+      "scaler": null,
+      "clipper": "iqr",
+      "use_temporal_features": false
+    },
+    "C5_temporal": {
+      "description": "C1 + temporal engineered features (hour_sin, hour_cos; from Step 10)",
+      "imputer": "median",
+      "scaler": null,
+      "clipper": null,
+      "use_temporal_features": true
+    }
+  },
+  "fold_safety_note": "All data-dependent transforms (imputer, clipper, scaler, one-hot encoder) are fit inside each fold on training rows only; validation rows are only transformed/predicted. Validation is never resampled or refit."
+}

@@ -1,0 +1,5 @@
+strategy,model,config,f1_Adverse,f1_Dry_Stress,f1_Heat_Stress,f1_High_Humidity,f1_Optimal,macro_f1,balanced_acc
+Stratified,DecisionTree,C4_iqr_clip,0.9984,1.0,0.9979,0.999,0.9995,0.999,0.9989
+Stratified,KNN,C3_standard,0.3917,0.685,0.2811,0.4624,0.7187,0.5078,0.4844
+TimeSeries,DecisionTree,C5_temporal,0.9954,1.0,0.9894,0.9993,0.9986,0.9966,0.9967
+TimeSeries,KNN,C3_standard,0.3793,0.6537,0.2284,0.4432,0.6949,0.4799,0.4579

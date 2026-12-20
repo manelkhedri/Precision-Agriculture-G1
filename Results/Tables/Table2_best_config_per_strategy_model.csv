@@ -1,0 +1,5 @@
+validation_strategy,model_name,best_config,accuracy_mean,accuracy_std,macro_f1_mean,macro_f1_std,weighted_f1_mean,balanced_accuracy_mean,balanced_accuracy_std,training_time_mean,inference_time_mean,n_folds
+Stratified,DecisionTree,C4_iqr_clip,0.9993,0.0009,0.999,0.0014,0.9993,0.9989,0.0015,0.6086,0.023,30
+Stratified,KNN,C3_standard,0.6149,0.0148,0.5078,0.0192,0.6014,0.4844,0.017,0.2277,0.3058,30
+TimeSeries,DecisionTree,C5_temporal,0.9979,0.0017,0.9966,0.0032,0.9979,0.9967,0.0033,0.8438,0.0636,5
+TimeSeries,KNN,C3_standard,0.5914,0.02,0.4799,0.0319,0.5768,0.4579,0.0258,0.1551,0.3406,5

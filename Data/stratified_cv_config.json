@@ -1,0 +1,22 @@
+{
+  "n_splits": 10,
+  "n_repeats": 3,
+  "total_fold_evaluations": 30,
+  "random_seeds": [
+    42,
+    43,
+    44
+  ],
+  "target_column": "environmental_condition",
+  "dataset_version": "v1.0-cleaned",
+  "scope": "development_only",
+  "n_development_rows": 11952,
+  "classes": [
+    "Adverse",
+    "Dry_Stress",
+    "Heat_Stress",
+    "High_Humidity",
+    "Optimal"
+  ],
+  "stratification_rule": "StratifiedKFold(n_splits=10, shuffle=True, random_state=seed) applied inside the development partition only. One fold is validation and nine folds are training per evaluation. Ten folds \u00d7 three repeats = 30 fold evaluations."
+}

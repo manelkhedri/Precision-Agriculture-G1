@@ -1,0 +1,23 @@
+{
+  "status": "NOT_RUN",
+  "reason": "No reliable independent spatial groups: sensor x zone is fully crossed (all 30 sensors appear in all 5 zones), and coordinates vary per row (unique ratio ~1.0000 per sensor). Per Rule 27 of Step 8, spatial groups are not fabricated and GroupKFold is not executed.",
+  "group_definition": null,
+  "number_of_folds": null,
+  "grouping_column": null,
+  "candidates_investigated": [
+    "sensor_node_id",
+    "field_zone",
+    "rounded_coordinates"
+  ],
+  "evidence_file": "Data/spatial_diagnostics.csv",
+  "decision_file": "Data/spatial_group_decision.md",
+  "splits_files_created": false,
+  "splits_spatial_csv": null,
+  "splits_spatial_json": null,
+  "dataset_version": "v1.0-cleaned",
+  "scope": "development_only",
+  "n_development_rows": 11952,
+  "target_column": "environmental_condition",
+  "primary_validation": "TimeSeriesSplit (gap=48, 5 folds)",
+  "reference_validation": "StratifiedKFold (10 folds \u00d7 3 repeats)"
+}

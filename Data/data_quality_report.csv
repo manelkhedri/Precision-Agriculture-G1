@@ -1,0 +1,119 @@
+check,column,result,details
+dtype,row_id,INFO,int64
+dtype,timestamp,INFO,datetime64[us]
+dtype,sensor_node_id,INFO,str
+dtype,field_zone,INFO,str
+dtype,latitude,INFO,float64
+dtype,longitude,INFO,float64
+dtype,crop_type,INFO,str
+dtype,growth_stage,INFO,str
+dtype,air_temperature_c,INFO,float64
+dtype,relative_humidity_pct,INFO,float64
+dtype,soil_temperature_c,INFO,float64
+dtype,soil_moisture_pct,INFO,float64
+dtype,soil_ph,INFO,float64
+dtype,soil_ec_ds_m,INFO,float64
+dtype,nitrogen_mg_kg,INFO,float64
+dtype,phosphorus_mg_kg,INFO,float64
+dtype,potassium_mg_kg,INFO,float64
+dtype,atmospheric_pressure_hpa,INFO,float64
+dtype,solar_radiation_w_m2,INFO,float64
+dtype,light_intensity_lux,INFO,float64
+dtype,wind_speed_m_s,INFO,float64
+dtype,wind_direction_deg,INFO,float64
+dtype,rainfall_mm,INFO,float64
+dtype,leaf_wetness_pct,INFO,float64
+dtype,co2_ppm,INFO,float64
+dtype,evapotranspiration_mm,INFO,float64
+dtype,irrigation_status,INFO,str
+dtype,irrigation_amount_l,INFO,float64
+dtype,water_flow_rate_l_min,INFO,float64
+dtype,battery_level_pct,INFO,float64
+dtype,signal_strength_dbm,INFO,float64
+dtype,sensor_status,INFO,str
+dtype,environmental_condition,INFO,str
+missing_values,row_id,PASS,0 missing (0.00%)
+missing_values,timestamp,PASS,0 missing (0.00%)
+missing_values,sensor_node_id,PASS,0 missing (0.00%)
+missing_values,field_zone,PASS,0 missing (0.00%)
+missing_values,latitude,PASS,0 missing (0.00%)
+missing_values,longitude,PASS,0 missing (0.00%)
+missing_values,crop_type,PASS,0 missing (0.00%)
+missing_values,growth_stage,PASS,0 missing (0.00%)
+missing_values,air_temperature_c,PASS,0 missing (0.00%)
+missing_values,relative_humidity_pct,PASS,0 missing (0.00%)
+missing_values,soil_temperature_c,PASS,0 missing (0.00%)
+missing_values,soil_moisture_pct,PASS,0 missing (0.00%)
+missing_values,soil_ph,PASS,0 missing (0.00%)
+missing_values,soil_ec_ds_m,PASS,0 missing (0.00%)
+missing_values,nitrogen_mg_kg,PASS,0 missing (0.00%)
+missing_values,phosphorus_mg_kg,PASS,0 missing (0.00%)
+missing_values,potassium_mg_kg,PASS,0 missing (0.00%)
+missing_values,atmospheric_pressure_hpa,PASS,0 missing (0.00%)
+missing_values,solar_radiation_w_m2,PASS,0 missing (0.00%)
+missing_values,light_intensity_lux,PASS,0 missing (0.00%)
+missing_values,wind_speed_m_s,PASS,0 missing (0.00%)
+missing_values,wind_direction_deg,PASS,0 missing (0.00%)
+missing_values,rainfall_mm,PASS,0 missing (0.00%)
+missing_values,leaf_wetness_pct,PASS,0 missing (0.00%)
+missing_values,co2_ppm,PASS,0 missing (0.00%)
+missing_values,evapotranspiration_mm,PASS,0 missing (0.00%)
+missing_values,irrigation_status,PASS,0 missing (0.00%)
+missing_values,irrigation_amount_l,PASS,0 missing (0.00%)
+missing_values,water_flow_rate_l_min,PASS,0 missing (0.00%)
+missing_values,battery_level_pct,PASS,0 missing (0.00%)
+missing_values,signal_strength_dbm,PASS,0 missing (0.00%)
+missing_values,sensor_status,PASS,0 missing (0.00%)
+missing_values,environmental_condition,PASS,0 missing (0.00%)
+duplicated_rows,ALL_COLUMNS,PASS,0 duplicated rows
+duplicated_timestamps,timestamp,PASS,0 duplicated timestamps
+invalid_timestamps,timestamp,PASS,0 unparseable timestamps
+invalid_numeric,latitude,PASS,all values parse as numeric
+invalid_numeric,longitude,PASS,all values parse as numeric
+invalid_numeric,air_temperature_c,PASS,all values parse as numeric
+invalid_numeric,relative_humidity_pct,PASS,all values parse as numeric
+invalid_numeric,soil_temperature_c,PASS,all values parse as numeric
+invalid_numeric,soil_moisture_pct,PASS,all values parse as numeric
+invalid_numeric,soil_ph,PASS,all values parse as numeric
+invalid_numeric,soil_ec_ds_m,PASS,all values parse as numeric
+invalid_numeric,nitrogen_mg_kg,PASS,all values parse as numeric
+invalid_numeric,phosphorus_mg_kg,PASS,all values parse as numeric
+invalid_numeric,potassium_mg_kg,PASS,all values parse as numeric
+invalid_numeric,atmospheric_pressure_hpa,PASS,all values parse as numeric
+invalid_numeric,solar_radiation_w_m2,PASS,all values parse as numeric
+invalid_numeric,light_intensity_lux,PASS,all values parse as numeric
+invalid_numeric,wind_speed_m_s,PASS,all values parse as numeric
+invalid_numeric,wind_direction_deg,PASS,all values parse as numeric
+invalid_numeric,rainfall_mm,PASS,all values parse as numeric
+invalid_numeric,leaf_wetness_pct,PASS,all values parse as numeric
+invalid_numeric,co2_ppm,PASS,all values parse as numeric
+invalid_numeric,evapotranspiration_mm,PASS,all values parse as numeric
+invalid_numeric,irrigation_amount_l,PASS,all values parse as numeric
+invalid_numeric,water_flow_rate_l_min,PASS,all values parse as numeric
+invalid_numeric,battery_level_pct,PASS,all values parse as numeric
+invalid_numeric,signal_strength_dbm,PASS,all values parse as numeric
+impossible_values,air_temperature_c,PASS,"0 outside [-20, 60]"
+impossible_values,relative_humidity_pct,PASS,"0 outside [0, 100]"
+impossible_values,soil_temperature_c,PASS,"0 outside [-20, 60]"
+impossible_values,soil_moisture_pct,PASS,"0 outside [0, 100]"
+impossible_values,soil_ph,PASS,"0 outside [0, 14]"
+impossible_values,soil_ec_ds_m,PASS,"0 outside [0, 20]"
+impossible_values,nitrogen_mg_kg,PASS,"0 outside [0, 500]"
+impossible_values,phosphorus_mg_kg,PASS,"0 outside [0, 500]"
+impossible_values,potassium_mg_kg,PASS,"0 outside [0, 1000]"
+impossible_values,atmospheric_pressure_hpa,PASS,"0 outside [800, 1100]"
+impossible_values,solar_radiation_w_m2,PASS,"0 outside [0, 1500]"
+impossible_values,light_intensity_lux,PASS,"0 outside [0, 200000]"
+impossible_values,wind_speed_m_s,PASS,"0 outside [0, 60]"
+impossible_values,wind_direction_deg,PASS,"0 outside [0, 360]"
+impossible_values,rainfall_mm,PASS,"0 outside [0, 500]"
+impossible_values,leaf_wetness_pct,PASS,"0 outside [0, 100]"
+impossible_values,co2_ppm,PASS,"0 outside [200, 5000]"
+impossible_values,evapotranspiration_mm,PASS,"0 outside [0, 50]"
+impossible_values,irrigation_amount_l,PASS,"0 outside [0, 10000]"
+impossible_values,water_flow_rate_l_min,PASS,"0 outside [0, 200]"
+impossible_values,battery_level_pct,PASS,"0 outside [0, 100]"
+impossible_values,signal_strength_dbm,PASS,"0 outside [-150, 0]"
+timestamp_monotonic,timestamp,PASS,chronological order preserved
+cardinality,sensor_node_id,INFO,30 distinct
+cardinality,field_zone,INFO,5 distinct
