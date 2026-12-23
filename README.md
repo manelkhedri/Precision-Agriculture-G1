@@ -10,8 +10,8 @@
 | **Institution** | École Nationale Supérieure des Technologies Avancées (ENSTA) |
 | **Country** | People's Democratic Republic of Algeria |
 | **Module / Project** | Precision Agriculture — Mini Project |
-| **Prepared by** | Khadri Manel |
-| **Supervised by** | Belattar Khadidja |
+| **Prepared by** | KHEDRI Manel |
+| **Supervised by** | BELATTAR Khadidja |
 | **Academic Year** | 2026–2027 |
 
 ---
